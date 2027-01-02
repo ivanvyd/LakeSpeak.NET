@@ -39,11 +39,11 @@
       },
       "Spectre.Console.Testing": {
         "type": "Direct",
-        "requested": "[0.57.2, )",
-        "resolved": "0.57.2",
-        "contentHash": "X9d6yEgamanA2F+OU28l8c00WZW36ZWeeIzHJLuCFFI1aK+uieG4O4KbYlGfGpnB4jPF+EsTTdEeTSk1ril0MA==",
+        "requested": "[0.58.0, )",
+        "resolved": "0.58.0",
+        "contentHash": "4viL1oljrIkB3AA8uU/HCELo9PDngZMU7mDFcZidj04VFDsx3oLKoSbxT+dxwRyqre3HmUyXKqHFozYrd8xWcA==",
         "dependencies": {
-          "Spectre.Console": "0.57.2"
+          "Spectre.Console": "0.58.0"
         }
       },
       "Verify.XunitV3": {
@@ -365,8 +365,8 @@
       },
       "Spectre.Console.Ansi": {
         "type": "Transitive",
-        "resolved": "0.57.2",
-        "contentHash": "Y1+u73shwP+JYHmrkdN6bSt2kaGBEAafhi2nrecczbXdFRey+k7J/WF9YPfcB0rqivv2S8fmif6FSBq9m/AFvw=="
+        "resolved": "0.58.0",
+        "contentHash": "/RslyMLwA0JZXsd+gXmeyOe38JUpxSaGy4fHoIFr1Z7DzfC1iRBqeIb+PfiH1Z+XL7Y81xycG8bhK6FujmNdHA=="
       },
       "System.Diagnostics.EventLog": {
         "type": "Transitive",
@@ -469,7 +469,7 @@
           "LakeSpeak.QuestionPacks": "[0.6.0, )",
           "LakeSpeak.Rendering": "[0.6.0, )",
           "Microsoft.Extensions.DependencyInjection": "[10.0.15, )",
-          "Spectre.Console": "[0.57.2, )",
+          "Spectre.Console": "[0.58.0, )",
           "System.CommandLine": "[3.0.0, )"
         }
       },
@@ -506,7 +506,7 @@
         "type": "Project",
         "dependencies": {
           "LakeSpeak.Genie": "[0.6.0, )",
-          "Spectre.Console": "[0.57.2, )"
+          "Spectre.Console": "[0.58.0, )"
         }
       },
       "Microsoft.Extensions.Configuration": {
@@ -600,11 +600,11 @@
       },
       "Spectre.Console": {
         "type": "CentralTransitive",
-        "requested": "[0.57.2, )",
-        "resolved": "0.57.2",
-        "contentHash": "wzsB+P9i6F9G+cFOJxRotCiQWNSzZVAMxi8YMiHlGXXU1JLMXGp7zSSqBMmROZS2bzpK5jk+Saa7Evp8HwqhKg==",
+        "requested": "[0.58.0, )",
+        "resolved": "0.58.0",
+        "contentHash": "Vcij9YZHIoHGc5TS9f+UerUr3aAl0L4L8L10m9slHX10fEdNG4QEM2hurXvg6QHPc+vZJ89nr3igdEr6vQOuOw==",
         "dependencies": {
-          "Spectre.Console.Ansi": "0.57.2"
+          "Spectre.Console.Ansi": "0.58.0"
         }
       },
       "System.CommandLine": {
